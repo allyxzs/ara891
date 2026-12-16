@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470">
+<rect width="860" height="470" fill="#f7f1e3"/>
+<text x="48" y="46" font-family="Georgia,serif" font-size="22" fill="#3a2c1c">ARA 891 · Caligrafia — proporções dos estilos</text>
+<text x="48" y="72" font-family="Georgia,serif" font-size="14" fill="#8a7355">em larguras de pena: ascendente (claro), altura-x (tinta) e descendente (cinza)</text>
+<text x="48" y="122" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">Cursiva clássica</text>
+<text x="48" y="142" font-family="Georgia,serif" font-size="12.5" fill="#8a7355">inclinação de 55°</text>
+<rect x="210" y="100" width="160.0" height="30" fill="#c9b18a"/>
+<rect x="370.0" y="100" width="200.0" height="30" fill="#3a2c1c"/>
+<rect x="570.0" y="100" width="160.0" height="30" fill="#9a8a72"/>
+<text x="290.0" y="121" font-family="monospace" font-size="14" text-anchor="middle" fill="#3a2c1c">4</text>
+<text x="470.0" y="121" font-family="monospace" font-size="14" text-anchor="middle" fill="#f7f1e3">5</text>
+<text x="650.0" y="121" font-family="monospace" font-size="14" text-anchor="middle" fill="#fffdf4">4</text>
+<text x="742.0" y="121" font-family="Georgia,serif" font-size="13" fill="#6b543a">linha de 13 penas</text>
+<text x="48" y="204" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">Itálica</text>
+<text x="48" y="224" font-family="Georgia,serif" font-size="12.5" fill="#8a7355">inclinação de 80°</text>
+<rect x="210" y="182" width="120.0" height="30" fill="#c9b18a"/>
+<rect x="330.0" y="182" width="200.0" height="30" fill="#3a2c1c"/>
+<rect x="530.0" y="182" width="120.0" height="30" fill="#9a8a72"/>
+<text x="270.0" y="203" font-family="monospace" font-size="14" text-anchor="middle" fill="#3a2c1c">3</text>
+<text x="430.0" y="203" font-family="monospace" font-size="14" text-anchor="middle" fill="#f7f1e3">5</text>
+<text x="590.0" y="203" font-family="monospace" font-size="14" text-anchor="middle" fill="#fffdf4">3</text>
+<text x="662.0" y="203" font-family="Georgia,serif" font-size="13" fill="#6b543a">linha de 11 penas</text>
+<text x="48" y="286" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">Gótica textura</text>
+<text x="48" y="306" font-family="Georgia,serif" font-size="12.5" fill="#8a7355">inclinação de 90°</text>
+<rect x="210" y="264" width="80.0" height="30" fill="#c9b18a"/>
+<rect x="290.0" y="264" width="240.0" height="30" fill="#3a2c1c"/>
+<rect x="530.0" y="264" width="80.0" height="30" fill="#9a8a72"/>
+<text x="250.0" y="285" font-family="monospace" font-size="14" text-anchor="middle" fill="#3a2c1c">2</text>
+<text x="410.0" y="285" font-family="monospace" font-size="14" text-anchor="middle" fill="#f7f1e3">6</text>
+<text x="570.0" y="285" font-family="monospace" font-size="14" text-anchor="middle" fill="#fffdf4">2</text>
+<text x="622.0" y="285" font-family="Georgia,serif" font-size="13" fill="#6b543a">linha de 10 penas</text>
+<text x="48" y="368" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">Uncial</text>
+<text x="48" y="388" font-family="Georgia,serif" font-size="12.5" fill="#8a7355">inclinação de 75°</text>
+<rect x="210" y="346" width="120.0" height="30" fill="#c9b18a"/>
+<rect x="330.0" y="346" width="160.0" height="30" fill="#3a2c1c"/>
+<rect x="490.0" y="346" width="80.0" height="30" fill="#9a8a72"/>
+<text x="270.0" y="367" font-family="monospace" font-size="14" text-anchor="middle" fill="#3a2c1c">3</text>
+<text x="410.0" y="367" font-family="monospace" font-size="14" text-anchor="middle" fill="#f7f1e3">4</text>
+<text x="530.0" y="367" font-family="monospace" font-size="14" text-anchor="middle" fill="#fffdf4">2</text>
+<text x="582.0" y="367" font-family="Georgia,serif" font-size="13" fill="#6b543a">linha de 9 penas</text>
+<text x="48" y="442" font-family="Georgia,serif" font-size="13" fill="#8a7355">com pena de 1 mm, a altura-x da cursiva é de 5 mm; troque a pena e a pauta inteira acompanha</text>
+</svg>
